@@ -1,20 +1,20 @@
 {
-  "name": "aprsd_gps_extension",
-  "package": "aprsd-gps-extension",
-  "version": "1.0.0",
-  "title": "مكتبة aprsd_gps_extension — مكتبة aprsd_gps_extension للغة APL للغة APL",
-  "description": "مكتبة aprsd_gps_extension للغة APL. كلمات عربية للغة APL تلف حزمة aprsd_gps_extension.",
-  "entry": "aprsd_gps_extension_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aprsd-gps-extension"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aprsd_gps_extension"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aprsd_gps_extension"
+ "name": "aprsd_gps_extension",
+ "package": "aprsd-gps-extension",
+ "version": "1.0.0",
+ "title": "مكتبة aprsd_gps_extension للغة APL",
+ "description": "مكتبة aprsd_gps_extension للغة APL. كلمات عربية للغة APL تلف حزمة aprsd_gps_extension.",
+ "entry": "aprsd_gps_extension_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aprsd-gps-extension"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aprsd_gps_extension"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aprsd_gps_extension"
 }
